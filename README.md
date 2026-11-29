@@ -43,13 +43,11 @@
        — Mascot
                                 <p align="center">
                   — Liu Yuwei ( Queen TBHX ) Share
-                                             <p align="center">
-— Arthia ( Conditional Share )
-                                                          <p align="center">
-— Part where Bambi , Hero X , Venti and Armin i highly kin
-                                                                       <p align="center">
+ <p align="center">
+— Part where Bambi , Hero X , Mirage and Armin i highly kin
+ <p align="center">
 — Shares a personality when I'm very comfortable with someone
-                                                                                    <p align="center">
+<p align="center">
 — Smartness and Determination 
                                                                                                  <p align="center">
  </a>
