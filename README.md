@@ -1,5 +1,9 @@
 <img width="100" src="https://komarev.com/ghpvc/?username=Chiiwara&color=ffabdc&style=for-the-badge&label=🕷" alt=![]>
 <p align="center">
+            <img width="800" alt="1000008114" src="https://github.com/user-attachments/assets/155959b0-62a9-4304-a3b9-50bdaf2df755" />
+<p align="center">
+            ART BY VAL YIPPEE
+<p align="center">
             <img width="600" alt="1000006830" src="https://github.com/user-attachments/assets/fbd6a392-7392-4275-9181-2f896a02b29e" />    
             <table border="0"> 
     <td align="center" align="middle" width="33%">
