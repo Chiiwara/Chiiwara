@@ -44,7 +44,7 @@
                                 <p align="center">
                   — Liu Yuwei ( Queen TBHX ) Share
  <p align="center">
-— Part where Bambi , Hero X , Mirage and Armin i highly kin
+— Part where Bambi , Hero X , Mirage , Venti and Armin i highly kin
  <p align="center">
 — Shares a personality when I'm very comfortable with someone
 <p align="center">
