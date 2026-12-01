@@ -212,7 +212,7 @@
 <br/><br/>
 𝘏𝘦 / 𝘏𝘪𝘮
 <br/><br/> ‎
-<a href="https://rentry.co/Chiisboundaries" target="[M]"<strong>𝘽𝙔𝙄</strong></a> ノ   <a href="https://github.com/ArthiaCarnation" target="[M]"<strong>𝘼𝙍𝙏𝙃𝙄𝘼</strong></a> ノ   <a href="https://github.com/PogranichnikLyubimaya" target="[M]"<strong>𝙂𝙇𝙊𝙍𝙄𝙕𝙀𝘿𝘼</strong></a> ノ
+<a href="" target="[M]"<strong>𝘽𝙔𝙄</strong></a> ノ   <a href="https://github.com/ArthiaCarnation" target="[M]"<strong>𝘼𝙍𝙏𝙃𝙄𝘼</strong></a> ノ   <a href="https://github.com/PogranichnikLyubimaya" target="[M]"<strong>𝙂𝙇𝙊𝙍𝙄𝙕𝙀𝘿𝘼</strong></a> ノ
 <a href="https://drive.google.com/drive/folders/1NZzrNNeBVdOyZfIBEYXZQ12AEawxclCP" target="[M]"<strong>
 𝘼𝙍𝙏 𝘾𝙊𝙇𝙇𝙀𝘾𝙏𝙄𝙊𝙉</strong></a> ノ <a href="https://primacyarthia.atabook.org/" target="[M]"<strong>𝘼𝙏𝘼𝘽𝙊𝙊𝙆</strong></a> 
 <br/><br/>
