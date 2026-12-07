@@ -1,11 +1,5 @@
 <img width="100" src="https://komarev.com/ghpvc/?username=Chiiwara&color=ffabdc&style=for-the-badge&label=🕷" alt=![]>
 <p align="center">
-            ang sama ng anak ko huy
-<p align="center">
-            <img width="700" alt="Screenshot 2026-12-02 095133" src="https://github.com/user-attachments/assets/e0672a2d-ec3a-4c5a-9b2d-103e16990343" />
-            <p align="center">
-            <img width="600" alt="1001000969" src="https://github.com/user-attachments/assets/d6bb4f96-b687-442b-b070-cdb73e7949aa" />
-<p align="center">
             <img width="800" alt="1000008115" src="https://github.com/user-attachments/assets/86548531-2339-4ef4-8eb2-6273cc739156" />
 <p align="center">
             ART BY VAL YIPPEE
