@@ -1,4 +1,9 @@
 <img width="100" src="https://komarev.com/ghpvc/?username=Chiiwara&color=ffabdc&style=for-the-badge&label=🕷" alt=![]>
+<p align="center">\
+            I LOVE MY FUSHI SO MUCHHH MY ONE OF MY JOY IN THE WHOLE WORLD !
+            <p align="center">
+            <img width="400" alt="Screenshot_2026-12-08-18-54-49-440_com android chrome-edit" src="https://github.com/user-attachments/assets/61574e2f-ca0d-44eb-841c-6f318a646ab4" />
+
 <p align="center">
             <img width="500" alt="1000008260" src="https://github.com/user-attachments/assets/22de008e-54fc-4e48-bb27-1cd3635655c4" />
 <p align="center">
