@@ -3,6 +3,7 @@
             with izu aoki and taka HAHAHHAA
 <p align="center">
 <video src="https://github.com/user-attachments/assets/2d8587e8-2616-4bb3-ac45-0047cf0cf94e">
+            <p align="center">
 <video src="https://github.com/user-attachments/assets/05cba982-2e2d-4b54-baf0-3bee332f8399">
 <p align="center">
             <img width="500" alt="1000008457" src="https://github.com/user-attachments/assets/eb06799d-28cf-4a33-bae4-f217704139aa" />
