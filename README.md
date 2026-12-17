@@ -2,7 +2,7 @@
 <p align="center">
             with izu aoki and taka HAHAHHAA
 <p align="center">
-<video src="https://github.com/user-attachments/assets/2d8587e8-2616-4bb3-ac45-0047cf0cf94e">
+<video src="https://github.com/user-attachments/assets/20d073e4-5110-44b8-81e6-653474ce8096">
             <p align="center">
 <video src="https://github.com/user-attachments/assets/05cba982-2e2d-4b54-baf0-3bee332f8399">
 <p align="center">
