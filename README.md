@@ -1,5 +1,15 @@
 <img width="100" src="https://komarev.com/ghpvc/?username=Chiiwara&color=ffabdc&style=for-the-badge&label=🕷" alt=![]>
 <p align="center">
+            
+
+<video src=https://github.com/user-attachments/assets/2d8587e8-2616-4bb3-ac45-0047cf0cf94e
+
+
+https://github.com/user-attachments/assets/05cba982-2e2d-4b54-baf0-3bee332f8399
+
+
+
+<p align="center">
             <img width="500" alt="1000008457" src="https://github.com/user-attachments/assets/eb06799d-28cf-4a33-bae4-f217704139aa" />
 <p align="center">
             <img width="800" alt="1000008115" src="https://github.com/user-attachments/assets/86548531-2339-4ef4-8eb2-6273cc739156" />
