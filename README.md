@@ -6,62 +6,7 @@
             <p align="center">
 <video src="https://github.com/user-attachments/assets/05cba982-2e2d-4b54-baf0-3bee332f8399">
 <p align="center">
-            <img width="500" alt="1000008457" src="https://github.com/user-attachments/assets/eb06799d-28cf-4a33-bae4-f217704139aa" />
-<p align="center">
-            <img width="800" alt="1000008115" src="https://github.com/user-attachments/assets/86548531-2339-4ef4-8eb2-6273cc739156" />
-<p align="center">
-            ART BY VAL YIPPEE
-<p align="center">
-            <img width="600" alt="1000006830" src="https://github.com/user-attachments/assets/fbd6a392-7392-4275-9181-2f896a02b29e" />    
-            <table border="0"> 
-    <td align="center" align="middle" width="33%">
-                  <p align="center">
-                              — Ruelia
-                               <p align="center">
-                                           — IRL
-                                            <p align="center">
-                              — Optimus Prime Non / Conditional Share
-                                            <p align="center">
-                              — Miguel O'Hara Hyper Share
-                                                         <p align="center">
-                              — My real life appearance and similar name
-                                                                      <p align="center">
-                              — How i style myself mostly 
-                                                                                   <p align="center">
-                              — Shares a deeper personality 
-                                                                                                <p align="center">
-                              — Literally my real life self
-                                                                                                             <p align="center">
-                  </td>
-      <td align="center" valign="middle" width="33%">
-                   <p align="center">
-        — Glorizeda
-                                   <p align="center">
-         — Self Insert
-                                 <p align="center">
-         — Pogranichnik / Ardeveus Non Share
-                                                             <p align="center">
-         —  Someone i wanted to be or see myself in                                                                                                                      <p align="center">
-                                —  My creativity , confidence , Fearless traits 
- <p align="center">
-          —  Shares parts of my personality mainly about self control and health care
- <p align="center">
- —  She's someone i would be thinking in the future to make myself move forward 
-                                                                                                                     <p align="center">
-              </td>
-      <td align="center" valign="middle" width="33%">   
-        — Chiiwara
-                   <p align="center">
-       — Mascot
-                                <p align="center">
-                  — Liu Yuwei ( Queen TBHX ) Share
- <p align="center">
-— Part where Bambi , Hero X , Mirage , Venti and Armin i highly kin
- <p align="center">
-— Shares a personality when I'm very comfortable with someone
-<p align="center">
-— Smartness and Determination 
-                                                                                                 <p align="center">
+            <img width="600" alt="1000006830" src="https://github.com/user-attachments/assets/fbd6a392-7392-4275-9181-2f896a02b29e" />      <p align="center">
  </a>
       </td>
     </tr>
@@ -108,6 +53,10 @@
 <summary> 🤖💫🕷️</summary>
 <table border="0"> 
     <td align="center" align="middle" width="50%">
+                <p align="center">
+            <img width="800" alt="1000008115" src="https://github.com/user-attachments/assets/86548531-2339-4ef4-8eb2-6273cc739156" />
+<p align="center">
+            ART BY VAL YIPPEE
          <p align="center">
         <img width="275" height="263" alt="Screenshot 2026-11-09 081119" src="https://github.com/user-attachments/assets/f740e004-9b99-4e1c-b932-1693809cf18d" />
               <p align="center">
