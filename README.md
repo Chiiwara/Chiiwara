@@ -47,6 +47,8 @@ Thank you for being one of my biggest memories in 2026 and I'm hoping more of us
 <img width="284" height="235" alt="Screenshot 2026-12-25 163903" src="https://github.com/user-attachments/assets/393da2d7-a73b-4d27-9daa-b3b2adeb6b26" />
 <img width="284" height="233" alt="Screenshot 2026-12-25 163856" src="https://github.com/user-attachments/assets/163174cc-6da4-4a20-904e-16e1f86f797e" />
 <img width="293" height="243" alt="Screenshot 2026-12-25 163833" src="https://github.com/user-attachments/assets/9b9540e2-6871-456a-a009-e8c5c96c9502" />
+                                                                   <p align="center">
+                                                                               Doing gifted skins 1/15 i think
 <p align="center">
             with izu aoki and taka HAHAHHAA
 <p align="center">
