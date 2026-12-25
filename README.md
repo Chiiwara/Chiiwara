@@ -1,7 +1,7 @@
 <img width="100" src="https://komarev.com/ghpvc/?username=Chiiwara&color=ffabdc&style=for-the-badge&label=🕷" alt=![]>
 
 <p align="center">
-            <img width="700" alt="1000008668" src="https://github.com/user-attachments/assets/22b8531c-1cfe-46b9-b7f3-06d6ee6ee1bc" />
+            <img width="500" alt="1000008668" src="https://github.com/user-attachments/assets/22b8531c-1cfe-46b9-b7f3-06d6ee6ee1bc" />
             <p align="center">
                         🎄
 <p align="center">
