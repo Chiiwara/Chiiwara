@@ -1,4 +1,17 @@
 <img width="100" src="https://komarev.com/ghpvc/?username=Chiiwara&color=ffabdc&style=for-the-badge&label=🕷" alt=![]>
+
+<p align="center">
+            <img width="900" alt="1000008668" src="https://github.com/user-attachments/assets/22b8531c-1cfe-46b9-b7f3-06d6ee6ee1bc" />
+            <p align="center">
+                        🎄
+<p align="center">
+Thank you for being one of my biggest memories in 2026 and I'm hoping more of us more memories will be remembered I'm so glad to be celebrating everything with y'all y'all are my family this is my advent circle my symbol of forever together I want to you guys to be the only group of people who will go through me through the end I want us to take care of each other even it's online a lot of feel deeply through words alone what more if we grow up together what more if we actually spend time in real life? And this is why I want us to grow with each other like a serious family would I love y'all so much I can't place myself anywhere without y'all genuinely thank you again for being apart of my forever Christmas together 🩷
+            <p align="center">
+    🎁 
+                        <p align="center">
+                                    <img width="900" alt="1000008666" src="https://github.com/user-attachments/assets/34851be1-edac-4ed3-86b1-d2ca6ff039ac" />
+<img width="900" alt="1000008661" src="https://github.com/user-attachments/assets/73fe34e8-5d82-4441-bbeb-6884a620699b" />
+<img width="900" alt="1000008655" src="https://github.com/user-attachments/assets/6ef67a23-dd41-405b-8f71-573f4545d4b0" />
 <p align="center">
             with izu aoki and taka HAHAHHAA
 <p align="center">
