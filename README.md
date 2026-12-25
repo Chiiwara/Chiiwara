@@ -11,8 +11,8 @@ Thank you for being one of my biggest memories in 2026 and I'm hoping more of us
                          <p align="center">
                                      GIFTED BY REX
                                            <p align="center">
-                                     <img width="432" height="768" alt="961e944eb9d5ce30cdd31b29fa2ed412" src="https://github.com/user-attachments/assets/05a08653-05d3-4e92-ab2c-f1d752c3d44e" />
-<img width="432" height="768" alt="7e8f0fe75e7a94d0c2405a0427dc51b2" src="https://github.com/user-attachments/assets/d4247924-dd3c-4ff0-ba86-b7a7f683f758" />
+                                     <img width="400" alt="961e944eb9d5ce30cdd31b29fa2ed412" src="https://github.com/user-attachments/assets/05a08653-05d3-4e92-ab2c-f1d752c3d44e" />
+<img width="400" alt="7e8f0fe75e7a94d0c2405a0427dc51b2" src="https://github.com/user-attachments/assets/d4247924-dd3c-4ff0-ba86-b7a7f683f758" />
 <img width="685" height="120" alt="Screenshot 2026-12-25 163440" src="https://github.com/user-attachments/assets/63c98dc6-475c-4956-b8a0-a7ef1d0c0da0" />
                         <p align="center">
                                     GIFTED BY IZU
@@ -26,11 +26,11 @@ Thank you for being one of my biggest memories in 2026 and I'm hoping more of us
 <img width="400" alt="Screenshot_2026-12-23-13-11-36-224_com discord-edit" src="https://github.com/user-attachments/assets/60bcecba-4ac3-4314-a7e5-c09e810a84f9" />
 <img width="284" height="236" alt="Screenshot 2026-12-25 164002" src="https://github.com/user-attachments/assets/3f7dd8f2-ed2a-41e9-aaf9-26f508e5b03a" />
                                       <p align="center">
-                                                  LETTER FROM MIKYI   
+                                          MESSAGE FROM VAL
                                      <p align="center">
                                     <img width="500" alt="1000008666" src="https://github.com/user-attachments/assets/34851be1-edac-4ed3-86b1-d2ca6ff039ac" />
                                                    <p align="center">
-                                                               MESSAGE FROM VAL
+                                               LETTER FROM MIKYI            
                                      <p align="center">
 <img width="500" alt="1000008661" src="https://github.com/user-attachments/assets/73fe34e8-5d82-4441-bbeb-6884a620699b" />
                                                           <p align="center">
