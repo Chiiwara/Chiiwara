@@ -8,10 +8,43 @@
 Thank you for being one of my biggest memories in 2026 and I'm hoping more of us more memories will be remembered I'm so glad to be celebrating everything with y'all y'all are my family this is my advent circle my symbol of forever together I want to you guys to be the only group of people who will go through me through the end I want us to take care of each other even it's online a lot of feel deeply through words alone what more if we grow up together what more if we actually spend time in real life? And this is why I want us to grow with each other like a serious family would I love y'all so much I can't place myself anywhere without y'all genuinely thank you again for being apart of my forever Christmas together 🩷
             <p align="center">
     🎁 
+                         <p align="center">
+                                     GIFTED BY REX
+                                           <p align="center">
+                                     <img width="432" height="768" alt="961e944eb9d5ce30cdd31b29fa2ed412" src="https://github.com/user-attachments/assets/05a08653-05d3-4e92-ab2c-f1d752c3d44e" />
+<img width="432" height="768" alt="7e8f0fe75e7a94d0c2405a0427dc51b2" src="https://github.com/user-attachments/assets/d4247924-dd3c-4ff0-ba86-b7a7f683f758" />
+<img width="685" height="120" alt="Screenshot 2026-12-25 163440" src="https://github.com/user-attachments/assets/63c98dc6-475c-4956-b8a0-a7ef1d0c0da0" />
                         <p align="center">
-                                    <img width="900" alt="1000008666" src="https://github.com/user-attachments/assets/34851be1-edac-4ed3-86b1-d2ca6ff039ac" />
-<img width="900" alt="1000008661" src="https://github.com/user-attachments/assets/73fe34e8-5d82-4441-bbeb-6884a620699b" />
-<img width="900" alt="1000008655" src="https://github.com/user-attachments/assets/6ef67a23-dd41-405b-8f71-573f4545d4b0" />
+                                    GIFTED BY IZU
+                                       <p align="center">
+                                    <img width="500" alt="1000008655" src="https://github.com/user-attachments/assets/6ef67a23-dd41-405b-8f71-573f4545d4b0" />
+                                    <img width="284" height="233" alt="Screenshot 2026-12-25 163856" src="https://github.com/user-attachments/assets/137d9920-9ece-42a5-a060-86bc1c0984b4" />
+                                     <p align="center">
+                                                 GIFTED BY HARU
+                                                  <p align="center">
+                                                 <img width="400" alt="Screenshot_2026-12-23-13-11-51-212_com discord-edit" src="https://github.com/user-attachments/assets/e2fff0b2-84dc-4036-aa17-59f05534e887" />
+<img width="400" alt="Screenshot_2026-12-23-13-11-36-224_com discord-edit" src="https://github.com/user-attachments/assets/60bcecba-4ac3-4314-a7e5-c09e810a84f9" />
+<img width="284" height="236" alt="Screenshot 2026-12-25 164002" src="https://github.com/user-attachments/assets/3f7dd8f2-ed2a-41e9-aaf9-26f508e5b03a" />
+                                      <p align="center">
+                                                  LETTER FROM MIKYI   
+                                     <p align="center">
+                                    <img width="500" alt="1000008666" src="https://github.com/user-attachments/assets/34851be1-edac-4ed3-86b1-d2ca6ff039ac" />
+                                                   <p align="center">
+                                                               MESSAGE FROM VAL
+                                     <p align="center">
+<img width="500" alt="1000008661" src="https://github.com/user-attachments/assets/73fe34e8-5d82-4441-bbeb-6884a620699b" />
+                                                          <p align="center">
+                                                                      LETTER'S 
+                                                   <p align="center">
+                                                               <img width="302" height="261" alt="Screenshot 2026-12-25 164055" src="https://github.com/user-attachments/assets/7b60d770-3112-41fd-a53a-4a6c7ee6ab1f" />
+<img width="283" height="239" alt="Screenshot 2026-12-25 164040" src="https://github.com/user-attachments/assets/ed322567-7474-4ba2-8a4e-06ee006e8d20" />
+<img width="284" height="236" alt="Screenshot 2026-12-25 164016" src="https://github.com/user-attachments/assets/838f02f6-8440-4a61-a6cc-799c4859567c" />
+<img width="284" height="236" alt="Screenshot 2026-12-25 164002" src="https://github.com/user-attachments/assets/090c2ffc-00f1-4c01-8a81-14478501633f" />
+<img width="301" height="235" alt="Screenshot 2026-12-25 163945" src="https://github.com/user-attachments/assets/d53df6ef-e6d2-4309-bfdd-e30a90634694" />
+<img width="282" height="236" alt="Screenshot 2026-12-25 163931" src="https://github.com/user-attachments/assets/a9e63cc4-c03b-427d-85bf-a7017768d9ee" />
+<img width="284" height="235" alt="Screenshot 2026-12-25 163903" src="https://github.com/user-attachments/assets/393da2d7-a73b-4d27-9daa-b3b2adeb6b26" />
+<img width="284" height="233" alt="Screenshot 2026-12-25 163856" src="https://github.com/user-attachments/assets/163174cc-6da4-4a20-904e-16e1f86f797e" />
+<img width="293" height="243" alt="Screenshot 2026-12-25 163833" src="https://github.com/user-attachments/assets/9b9540e2-6871-456a-a009-e8c5c96c9502" />
 <p align="center">
             with izu aoki and taka HAHAHHAA
 <p align="center">
