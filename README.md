@@ -225,10 +225,10 @@ Thank you for being one of my biggest memories in 2026 and I'm hoping more of us
  <img width="2763" height="2136" alt="Screenshot_2025-11-12-07-52-49-404_com miui gallery-edit" src="https://github.com/user-attachments/assets/bfb78dcf-b799-4292-be70-bd456b925328" />   
 𝘔𝘺 𝘍𝘢𝘮𝘪𝘭𝘺 !! 𝘈𝘰𝘬𝘪 , 𝘝𝘦𝘵𝘩𝘦𝘳 , 𝘟𝘦𝘯𝘦 , 𝘔𝘪𝘬𝘰 , 𝘔𝘪𝘬𝘺𝘪𝘪 , 𝘒𝘶𝘳𝘰 , 𝘒𝘺𝘶 , 𝘓𝘦𝘮𝘰𝘯𝘪 , 𝘙𝘦𝘹 , 𝘐𝘳𝘦𝘯𝘦 , 𝘚𝘦𝘹𝘺 , 𝘑𝘰𝘴𝘩𝘶𝘢 , 𝘔𝘦𝘪 , 𝘒𝘢𝘰 , 𝘈𝘳𝘵𝘦𝘳𝘮𝘪𝘴 ( 𝘚𝘰𝘯 ) , 𝘒𝘦𝘷𝘺 ( 𝘕𝘦𝘱 ) 
 , 𝘏𝘢𝘯 , 𝘐𝘻𝘶 , 𝘏𝘢𝘳𝘶𝘬𝘢 ( 𝘈𝘶𝘯𝘵 ) , 𝘛𝘢𝘳𝘰
-    ──── ୨୧ ────                
- My Friends !! 𝘔𝘢𝘪 , 𝘔𝘢𝘳𝘪 , 𝘓𝘶𝘤 , 𝘠𝘶𝘬𝘢 , 𝘙𝘦𝘪 , 𝘒𝘦𝘳𝘰 , 𝘈𝘯𝘨𝘦𝘭 , 𝘙𝘪𝘯𝘨 , 𝘚𝘩𝘢𝘯 , 𝘋𝘸𝘢𝘺𝘯𝘦 , 𝘝𝘢𝘭 , 𝘛𝘢𝘬𝘢
-                    
-          <br/><br/>
+                      <br/><br/>
+    ──── ୨୧ ──── 
+                      <br/><br/>
+ My Friends !! 𝘔𝘢𝘪 , 𝘔𝘢𝘳𝘪 , 𝘓𝘶𝘤 , 𝘠𝘶𝘬𝘢 , 𝘙𝘦𝘪 , 𝘒𝘦𝘳𝘰 , 𝘈𝘯𝘨𝘦𝘭 , 𝘙𝘪𝘯𝘨 , 𝘚𝘩𝘢𝘯 , 𝘋𝘸𝘢𝘺𝘯𝘦 , 𝘝𝘢𝘭 , 𝘛𝘢𝘬𝘢              <br/><br/>
 ──── ୨୧ ────
                 <br/><br/>
             <img width="500" alt="Untitled46_20260927095748" src="https://github.com/user-attachments/assets/620537e5-384d-4219-a885-128d4f53098e" />
