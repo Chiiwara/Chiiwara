@@ -95,11 +95,11 @@ Thank you for being one of my biggest memories in 2026 and I'm hoping more of us
                       <p align="center">
            <div align="center">
   <details>
-<summary> 🤖💫🕷️</summary>
+<summary> 🤖💫</summary>
 <table border="0"> 
     <td align="center" align="middle" width="50%">
                 <p align="center">
-            <img width="800" alt="1000008115" src="https://github.com/user-attachments/assets/86548531-2339-4ef4-8eb2-6273cc739156" />
+            <img width="400" alt="1000008112" src="https://github.com/user-attachments/assets/6544b42e-f28f-4d84-9c1d-b27b29eed931" />
 <p align="center">
             ART BY VAL YIPPEE
          <p align="center">
@@ -184,21 +184,12 @@ Thank you for being one of my biggest memories in 2026 and I'm hoping more of us
     <img width="700" alt="JWAaqjHf" src="https://github.com/user-attachments/assets/75216d92-9cd5-4d30-87cf-f4970cb59acb" />
     <p align="center">
   </td>
-      <td align="center" valign="middle" width="50%">
- <p align="center">     
-   <video src="https://github.com/user-attachments/assets/b418a1d5-9f84-4621-a3dc-a894ed7cb968">
- <p align="center">
-<img width="754" height="1024" alt="Screenshot_2026-11-09-21-24-50-469_com ss android ugc trill-edit" src="https://github.com/user-attachments/assets/5cf56109-c289-4792-a810-cae3981a6c1b" />
- <p align="center">
-    i wanna yap about how nerdy miguel o'hara is
-   <p align="center">
         </a>
       </td>
     </tr>
   </table>
 </div>
    </details>
-           
 <div align="center">
 <table border="0"> 
     <tr/>
