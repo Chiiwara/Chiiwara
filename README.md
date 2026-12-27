@@ -8,8 +8,9 @@
                                     High school in Jakarta - NIKI 
 <p align="center">
 Thank you for being one of my biggest memories in 2026 and I'm hoping more of us more memories will be remembered I'm so glad to be celebrating everything with y'all y'all are my family this is my advent circle my symbol of forever together I want to you guys to be the only group of people who will go through me through the end I want us to take care of each other even it's online a lot of feel deeply through words alone what more if we grow up together what more if we actually spend time in real life? And this is why I want us to grow with each other like a serious family would I love y'all so much I can't place myself anywhere without y'all genuinely thank you again for being apart of my forever Christmas together 🩷
-            <p align="center">
-    🎁 
+            <div align="center">
+              <details>
+<summary>🎁 </summary>
                          <p align="center">
                                      GIFTED BY REX
                                            <p align="center">
@@ -48,20 +49,14 @@ Thank you for being one of my biggest memories in 2026 and I'm hoping more of us
 <img width="284" height="233" alt="Screenshot 2026-12-25 163856" src="https://github.com/user-attachments/assets/163174cc-6da4-4a20-904e-16e1f86f797e" />
 <img width="293" height="243" alt="Screenshot 2026-12-25 163833" src="https://github.com/user-attachments/assets/9b9540e2-6871-456a-a009-e8c5c96c9502" />
                                                                    <p align="center">
-                                                                               Doing gifted skins 1/15 i think
-<p align="center">
             with izu aoki and taka HAHAHHAA
 <p align="center">
 <video src="https://github.com/user-attachments/assets/20d073e4-5110-44b8-81e6-653474ce8096">
             <p align="center">
 <video src="https://github.com/user-attachments/assets/05cba982-2e2d-4b54-baf0-3bee332f8399">
 <p align="center">
-            <img width="600" alt="1000006830" src="https://github.com/user-attachments/assets/fbd6a392-7392-4275-9181-2f896a02b29e" />      <p align="center">
- </a>
-      </td>
-    </tr>
-  </table>
-</div>
+            <img width="600" alt="1000006830" src="https://github.com/user-attachments/assets/fbd6a392-7392-4275-9181-2f896a02b29e" />     
+               </details>         
          <p align="center">
 <div align="center">
               <details>
