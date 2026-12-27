@@ -12,28 +12,28 @@ Thank you for being one of my biggest memories in 2026 and I'm hoping more of us
                          <p align="center">
                                      GIFTED BY REX
                                            <p align="center">
-                                     <img width="400" alt="961e944eb9d5ce30cdd31b29fa2ed412" src="https://github.com/user-attachments/assets/05a08653-05d3-4e92-ab2c-f1d752c3d44e" />
-<img width="400" alt="7e8f0fe75e7a94d0c2405a0427dc51b2" src="https://github.com/user-attachments/assets/d4247924-dd3c-4ff0-ba86-b7a7f683f758" />
-<img width="685" height="120" alt="Screenshot 2026-12-25 163440" src="https://github.com/user-attachments/assets/63c98dc6-475c-4956-b8a0-a7ef1d0c0da0" />
+                                     <img width="300" alt="1000008676" src="https://github.com/user-attachments/assets/31459fdf-e171-43f2-9da3-fb3ddf1e2cea" />
+<img width="300"alt="1000008678" src="https://github.com/user-attachments/assets/4df790de-74ea-44e8-b4ba-62aba7d60554" />
+<img width="200" alt="Screenshot 2026-12-25 163440" src="https://github.com/user-attachments/assets/63c98dc6-475c-4956-b8a0-a7ef1d0c0da0" />
                         <p align="center">
                                     GIFTED BY IZU
                                        <p align="center">
-                                    <img width="500" alt="1000008655" src="https://github.com/user-attachments/assets/6ef67a23-dd41-405b-8f71-573f4545d4b0" />
+                                    <img width="300" alt="1000008655" src="https://github.com/user-attachments/assets/6ef67a23-dd41-405b-8f71-573f4545d4b0" />
                                     <img width="284" height="233" alt="Screenshot 2026-12-25 163856" src="https://github.com/user-attachments/assets/137d9920-9ece-42a5-a060-86bc1c0984b4" />
                                      <p align="center">
                                                  GIFTED BY HARU
                                                   <p align="center">
-                                                 <img width="400" alt="Screenshot_2026-12-23-13-11-51-212_com discord-edit" src="https://github.com/user-attachments/assets/e2fff0b2-84dc-4036-aa17-59f05534e887" />
-<img width="400" alt="Screenshot_2026-12-23-13-11-36-224_com discord-edit" src="https://github.com/user-attachments/assets/60bcecba-4ac3-4314-a7e5-c09e810a84f9" />
+                                                 <img width="300" alt="Screenshot_2026-12-23-13-11-51-212_com discord-edit" src="https://github.com/user-attachments/assets/e2fff0b2-84dc-4036-aa17-59f05534e887" />
+<img width="300" alt="Screenshot_2026-12-23-13-11-36-224_com discord-edit" src="https://github.com/user-attachments/assets/60bcecba-4ac3-4314-a7e5-c09e810a84f9" />
 <img width="284" height="236" alt="Screenshot 2026-12-25 164002" src="https://github.com/user-attachments/assets/3f7dd8f2-ed2a-41e9-aaf9-26f508e5b03a" />
                                       <p align="center">
                                           MESSAGE FROM VAL
                                      <p align="center">
-                                    <img width="500" alt="1000008666" src="https://github.com/user-attachments/assets/34851be1-edac-4ed3-86b1-d2ca6ff039ac" />
+                                    <img width="300" alt="1000008666" src="https://github.com/user-attachments/assets/34851be1-edac-4ed3-86b1-d2ca6ff039ac" />
                                                    <p align="center">
                                                LETTER FROM MIKYI            
                                      <p align="center">
-<img width="500" alt="1000008661" src="https://github.com/user-attachments/assets/73fe34e8-5d82-4441-bbeb-6884a620699b" />
+<img width="300" alt="1000008661" src="https://github.com/user-attachments/assets/73fe34e8-5d82-4441-bbeb-6884a620699b" />
                                                           <p align="center">
                                                                       LETTER'S 
                                                    <p align="center">
@@ -70,12 +70,12 @@ Thank you for being one of my biggest memories in 2026 and I'm hoping more of us
                                                            <p align="center">
             HARUUU TYSM FOR STAYING UP LATE ILY AS MY FAMILYY 
                                                                                  <p align="center">
-                         <img width="400" alt="Screenshot_2026-11-12-16-36-50-409_com discord-edit" src="https://github.com/user-attachments/assets/06b89fa3-1424-431f-83bb-9a2d22da028c" />
-     <img width="400" alt="Screenshot_2026-11-12-16-37-02-065_com discord-edit" src="https://github.com/user-attachments/assets/91a8da8b-6850-4435-9ab9-5126ada0dac4" />
-      <img width="500" alt="Untitled554_20261111225601" src="https://github.com/user-attachments/assets/b60fe74a-5413-4ed3-85c1-612275c03a6d" />                 <p align="center">
+                         <img width="300" alt="Screenshot_2026-11-12-16-36-50-409_com discord-edit" src="https://github.com/user-attachments/assets/06b89fa3-1424-431f-83bb-9a2d22da028c" />
+     <img width="300" alt="Screenshot_2026-11-12-16-37-02-065_com discord-edit" src="https://github.com/user-attachments/assets/91a8da8b-6850-4435-9ab9-5126ada0dac4" />
+      <img width="300" alt="Untitled554_20261111225601" src="https://github.com/user-attachments/assets/b60fe74a-5413-4ed3-85c1-612275c03a6d" />                 <p align="center">
                   Aoki will always be my best big bro thank you for being the best
            <p align="center">
-                   <img width="600" alt="Screenshot_2026-11-12-16-34-26-561_com discord-edit" src="https://github.com/user-attachments/assets/994b7638-5b9e-41a7-b57c-8e473965a39b" />
+                   <img width="400" alt="Screenshot_2026-11-12-16-34-26-561_com discord-edit" src="https://github.com/user-attachments/assets/994b7638-5b9e-41a7-b57c-8e473965a39b" />
     <img width="400" alt="Screenshot_2026-11-12-16-34-46-869_com discord-edit" src="https://github.com/user-attachments/assets/214ca33e-4ec6-4228-9b3f-321995c8c546" />
 <img width="300" alt="Screenshot_2026-11-12-11-33-16-093_com instagram android-edit" src="https://github.com/user-attachments/assets/fd98704a-c798-4866-bf2e-7a8e46d14a00" />
              <p align="center">
@@ -88,7 +88,7 @@ Thank you for being one of my biggest memories in 2026 and I'm hoping more of us
 <img width="300" alt="Screenshot_2026-11-12-16-33-45-275_com discord-edit" src="https://github.com/user-attachments/assets/d90d5b17-db01-4e97-b9c5-4f0ab2add154" />
 <img width="200" alt="Screenshot_2026-11-12-16-35-57-609_com discord-edit" src="https://github.com/user-attachments/assets/471f7cce-1b95-4f20-ba0f-5dd0e23e2735" />
 <img width="200" alt="pony-town-hbd_2_chii__semiverb-boop-sit-blinking-padded-4x" src="https://github.com/user-attachments/assets/770cba08-c0b6-4ed2-8f11-72549fdf7e4d" />
-                  <img width="700* alt="1000008203" src="https://github.com/user-attachments/assets/36f0418b-4425-4c41-a8ae-8e4cbd7c5cfd" />
+                  <img width="400"alt="1000008203" src="https://github.com/user-attachments/assets/36f0418b-4425-4c41-a8ae-8e4cbd7c5cfd" />
       </details>
                       <p align="center">
            <div align="center">
