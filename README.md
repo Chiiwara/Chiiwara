@@ -1,14 +1,46 @@
 <img width="100" src="https://komarev.com/ghpvc/?username=Chiiwara&color=ffabdc&style=for-the-badge&label=🕷" alt=![]>
-
-<p align="center">
+<div align="center">
+<table border="0"> 
+    <tr/>
+      <td align="center" align="middle" width="32%">
+        <img width="500" alt="laWtVWDX" src="https://github.com/user-attachments/assets/3b1257ce-a444-4d76-9f52-a98f234232d7" /> <p align="center">
             <img width="500" alt="1000008668" src="https://github.com/user-attachments/assets/22b8531c-1cfe-46b9-b7f3-06d6ee6ee1bc" />
-                        <p align="center">
+  </td>
+      <td align="center" valign="middle" width="10%">
+        <p align="center"> ‎
+<img width="100" alt="Screenshot 2026-09-14 082722" src="https://github.com/user-attachments/assets/760bf791-42e8-49f9-884d-58be0e54b710" />
+ <br/><br/>
+𝐂𝐇𝐈𝐈𝐖𝐀𝐑𝐀
+<br/><br/>
+𝘏𝘦 / 𝘏𝘪𝘮
+<br/><br/> ‎
+<a href="" target="[M]"<strong>𝘽𝙔𝙄</strong></a> ノ   <a href="https://github.com/ArthiaCarnation" target="[M]"<strong>𝘼𝙍𝙏𝙃𝙄𝘼</strong></a> ノ   <a href="https://github.com/PogranichnikLyubimaya" target="[M]"<strong>𝙂𝙇𝙊𝙍𝙄𝙕𝙀𝘿𝘼</strong></a> ノ
+<a href="https://drive.google.com/drive/folders/1NZzrNNeBVdOyZfIBEYXZQ12AEawxclCP" target="[M]"<strong>
+𝘼𝙍𝙏 𝘾𝙊𝙇𝙇𝙀𝘾𝙏𝙄𝙊𝙉</strong></a> ノ <a href="https://primacyarthia.atabook.org/" target="[M]"<strong>𝘼𝙏𝘼𝘽𝙊𝙊𝙆</strong></a> 
+<br/><br/>
+ <img width="2763" height="2136" alt="Screenshot_2025-11-12-07-52-49-404_com miui gallery-edit" src="https://github.com/user-attachments/assets/bfb78dcf-b799-4292-be70-bd456b925328" />   
+𝘔𝘺 𝘍𝘢𝘮𝘪𝘭𝘺 !! 𝘈𝘰𝘬𝘪 , 𝘝𝘦𝘵𝘩𝘦𝘳 , 𝘟𝘦𝘯𝘦 , 𝘔𝘪𝘬𝘰 , 𝘔𝘪𝘬𝘺𝘪𝘪 , 𝘒𝘶𝘳𝘰 , 𝘒𝘺𝘶 , 𝘓𝘦𝘮𝘰𝘯𝘪 , 𝘙𝘦𝘹 , 𝘐𝘳𝘦𝘯𝘦 , 𝘚𝘦𝘹𝘺 , 𝘑𝘰𝘴𝘩𝘶𝘢 , 𝘔𝘦𝘪 , 𝘒𝘢𝘰 , 𝘈𝘳𝘵𝘦𝘳𝘮𝘪𝘴 ( 𝘚𝘰𝘯 ) , 𝘒𝘦𝘷𝘺 ( 𝘕𝘦𝘱 ) 
+, 𝘏𝘢𝘯 , 𝘐𝘻𝘶 , 𝘏𝘢𝘳𝘶𝘬𝘢 ( 𝘈𝘶𝘯𝘵 ) , 𝘛𝘢𝘳𝘰
+                      <br/><br/>
+──── 
+                      <br/><br/>
+ 𝘔𝘢𝘪 , 𝘔𝘢𝘳𝘪 , 𝘓𝘶𝘤 , 𝘠𝘶𝘬𝘢 , 𝘙𝘦𝘪 , 𝘒𝘦𝘳𝘰 , 𝘈𝘯𝘨𝘦𝘭 , 𝘙𝘪𝘯𝘨 , 𝘚𝘩𝘢𝘯 , 𝘋𝘸𝘢𝘺𝘯𝘦 , 𝘝𝘢𝘭 , 𝘛𝘢𝘬𝘢              <br/><br/>
+──── ୨୧ ────
+                <br/><br/>
+            <img width="500" alt="Untitled46_20260927095748" src="https://github.com/user-attachments/assets/620537e5-384d-4219-a885-128d4f53098e" />
+<img width="500" alt="Untitled140_20251227200043" src="https://github.com/user-attachments/assets/89654afd-4e02-441c-8122-b36335cedaa9" />
+‎<br/><br/>
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
+ <div align="center">
+              <details>
+<summary>💝 </summary>        
                                     High school in Jakarta - NIKI 
 <p align="center">
-Thank you for being one of my biggest memories in 2026 and I'm hoping more of us more memories will be remembered I'm so glad to be celebrating everything with y'all y'all are my family this is my advent circle my symbol of forever together I want to you guys to be the only group of people who will go through me through the end I want us to take care of each other even it's online a lot of feel deeply through words alone what more if we grow up together what more if we actually spend time in real life? And this is why I want us to grow with each other like a serious family would I love y'all so much I can't place myself anywhere without y'all genuinely thank you again for being apart of my forever Christmas together 
-            <div align="center">
-              <details>
-<summary>💝 </summary>
+Thank you for being one of my biggest memories in 2026 and I'm hoping more of us more memories will be remembered I'm so glad to be celebrating everything with y'all y'all are my family this is my advent circle my symbol of forever together I want to you guys to be the only group of people who will go through me through the end I want us to take care of each other even it's online a lot of feel deeply through words alone what more if we grow up together what more if we actually spend time in real life? And this is why I want us to grow with each other like a serious family would I love y'all so much I can't place myself anywhere without y'all genuinely thank you again for being apart of my forever Christmas together            
                          <p align="center">
                                      GIFTED BY REX
                                            <p align="center">
@@ -188,78 +220,3 @@ Thank you for being one of my biggest memories in 2026 and I'm hoping more of us
   </table>
 </div>
    </details>
-<div align="center">
-<table border="0"> 
-    <tr/>
-      <td align="center" align="middle" width="32%">
-        <img width="400" alt="laWtVWDX" src="https://github.com/user-attachments/assets/3b1257ce-a444-4d76-9f52-a98f234232d7" />
-  </td>
-      <td align="center" valign="middle" width="10%">
-        <p align="center"> ‎
-<img width="100" alt="pony-town-Chiiwara !! ⭐🍓-boop-sit-blinking-toy422-4x" src="https://github.com/user-attachments/assets/96bee98c-d8e6-465c-8ab9-a61888ed8d84" />
- <br/><br/>
-𝐂𝐇𝐈𝐈𝐖𝐀𝐑𝐀
-<br/><br/>
-𝘏𝘦 / 𝘏𝘪𝘮
-<br/><br/> ‎
-<a href="" target="[M]"<strong>𝘽𝙔𝙄</strong></a> ノ   <a href="https://github.com/ArthiaCarnation" target="[M]"<strong>𝘼𝙍𝙏𝙃𝙄𝘼</strong></a> ノ   <a href="https://github.com/PogranichnikLyubimaya" target="[M]"<strong>𝙂𝙇𝙊𝙍𝙄𝙕𝙀𝘿𝘼</strong></a> ノ
-<a href="https://drive.google.com/drive/folders/1NZzrNNeBVdOyZfIBEYXZQ12AEawxclCP" target="[M]"<strong>
-𝘼𝙍𝙏 𝘾𝙊𝙇𝙇𝙀𝘾𝙏𝙄𝙊𝙉</strong></a> ノ <a href="https://primacyarthia.atabook.org/" target="[M]"<strong>𝘼𝙏𝘼𝘽𝙊𝙊𝙆</strong></a> 
-<br/><br/>
- <img width="2763" height="2136" alt="Screenshot_2025-11-12-07-52-49-404_com miui gallery-edit" src="https://github.com/user-attachments/assets/bfb78dcf-b799-4292-be70-bd456b925328" />   
-𝘔𝘺 𝘍𝘢𝘮𝘪𝘭𝘺 !! 𝘈𝘰𝘬𝘪 , 𝘝𝘦𝘵𝘩𝘦𝘳 , 𝘟𝘦𝘯𝘦 , 𝘔𝘪𝘬𝘰 , 𝘔𝘪𝘬𝘺𝘪𝘪 , 𝘒𝘶𝘳𝘰 , 𝘒𝘺𝘶 , 𝘓𝘦𝘮𝘰𝘯𝘪 , 𝘙𝘦𝘹 , 𝘐𝘳𝘦𝘯𝘦 , 𝘚𝘦𝘹𝘺 , 𝘑𝘰𝘴𝘩𝘶𝘢 , 𝘔𝘦𝘪 , 𝘒𝘢𝘰 , 𝘈𝘳𝘵𝘦𝘳𝘮𝘪𝘴 ( 𝘚𝘰𝘯 ) , 𝘒𝘦𝘷𝘺 ( 𝘕𝘦𝘱 ) 
-, 𝘏𝘢𝘯 , 𝘐𝘻𝘶 , 𝘏𝘢𝘳𝘶𝘬𝘢 ( 𝘈𝘶𝘯𝘵 ) , 𝘛𝘢𝘳𝘰
-                      <br/><br/>
-    ──── ୨୧ ──── 
-                      <br/><br/>
- My Friends !! 𝘔𝘢𝘪 , 𝘔𝘢𝘳𝘪 , 𝘓𝘶𝘤 , 𝘠𝘶𝘬𝘢 , 𝘙𝘦𝘪 , 𝘒𝘦𝘳𝘰 , 𝘈𝘯𝘨𝘦𝘭 , 𝘙𝘪𝘯𝘨 , 𝘚𝘩𝘢𝘯 , 𝘋𝘸𝘢𝘺𝘯𝘦 , 𝘝𝘢𝘭 , 𝘛𝘢𝘬𝘢              <br/><br/>
-──── ୨୧ ────
-                <br/><br/>
-            <img width="500" alt="Untitled46_20260927095748" src="https://github.com/user-attachments/assets/620537e5-384d-4219-a885-128d4f53098e" />
-<img width="500" alt="Untitled140_20251227200043" src="https://github.com/user-attachments/assets/89654afd-4e02-441c-8122-b36335cedaa9" />
-‎<br/><br/>
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
-<div align="center">
-        <p align="center"> ‎
-<img width="100" alt="Screenshot 2026-09-14 082722" src="https://github.com/user-attachments/assets/760bf791-42e8-49f9-884d-58be0e54b710" />
-  ‎   <p align="center"> 
-𝐎𝐓𝐇𝐄𝐑 𝐒𝐎𝐍𝐀𝐒
-     <p align="center"> 
-<img width="100" alt="pony-town-Базовый минимум Ardeveus 🖤-sit-blinking-4x" src="https://github.com/user-attachments/assets/e81c73bc-3a5f-4748-8474-ce11f853f98b" />
-<img width="100" alt="pony-town-Miguel O&#39;Hara-sit-blinking-4x" src="https://github.com/user-attachments/assets/69806bba-c790-4426-9f20-408e8e0d7c3a" />
-   <p align="center"> 
-    ────
-    <p align="center"> 
-𝐇𝐲𝐩𝐞𝐫 𝐒𝐡𝐚𝐫𝐞 │ 𝐇𝐞𝐚𝐯𝐲 𝐒𝐞𝐥𝐞𝐜𝐭𝐢𝐯𝐞 𝐒𝐡𝐚𝐫𝐢𝐧𝐠 │ 𝐍𝐨𝐧𝐒𝐡𝐚𝐫𝐢𝐧𝐠
-      <p align="center"> 
-𝘔𝘪𝘨𝘶𝘦𝘭 𝘖'𝘏𝘢𝘳𝘢 ノ 𝘓𝘦𝘷𝘪 │  𝘝𝘦𝘯𝘵𝘪&𝘈𝘳𝘵𝘩𝘪𝘢 │ 𝘗𝘳𝘰𝘨𝘢𝘯𝘪𝘤𝘬𝘯𝘪𝘬 ノ 𝘈𝘳𝘥𝘦𝘷𝘦𝘶𝘴 ノ 𝘖𝘱𝘵𝘪𝘮𝘶𝘴 𝘗𝘳𝘪𝘮𝘦 
-        <p align="center"> 
-     <img width="128" alt="tumblr_8b089f072640ceab369adbe2bfac9b0f_d733d56c_540" src="https://github.com/user-attachments/assets/b84f08de-7bb6-4c84-81cc-00cb310fb2ad" />
-          <img width="150" alt="221269" src="https://github.com/user-attachments/assets/b1c2f45a-0128-46a5-a901-affa4c1ecee4" />   │ 
-<img width="100" alt="1000005984" src="https://github.com/user-attachments/assets/8b9edd78-13e9-4d94-b903-50f383cccd63" />│            
-<img width="100" alt="slothlo-pogranichnik" src="https://github.com/user-attachments/assets/c97e9d67-7d95-480b-8803-7c9b70d731c8" />
-<img width="100" alt="1000005983" src="https://github.com/user-attachments/assets/2a547cd2-fa2a-4983-8b78-0e24ad8b1156" />
-          <img width="100" alt="tumblr_cf37faa4c4e417e9367dd1467ab2e91b_050ee446_640" src="https://github.com/user-attachments/assets/eaee6a2b-2d56-4b02-9fbf-20abf4cafcb4" />
-    <p align="center"> 
- <video src="https://github.com/user-attachments/assets/98f2f5a6-fdb8-4105-8af6-81415f535c72">
-    <p align="center"> 
-<video src="https://github.com/user-attachments/assets/2e35f9f8-6543-4c2a-812a-fbef68c26037">
-    <p align="center"> 
-<video src="https://github.com/user-attachments/assets/a407d82c-ac6f-49a8-82ce-561ce555b0e7">
-    <p align="center"> 
-    <video src="https://github.com/user-attachments/assets/26be661a-2567-46c7-b24a-c947cf42a22e">
-
-
-
-
-
-
-
-
-
-
-
