@@ -37,9 +37,7 @@
 </div>
  <div align="center">
               <details>
-<summary>💝 </summary>        
-                                    High school in Jakarta - NIKI 
-<p align="center">
+<summary>🎄🕯️</summary>        
 Thank you for being one of my biggest memories in 2026 and I'm hoping more of us more memories will be remembered I'm so glad to be celebrating everything with y'all y'all are my family this is my advent circle my symbol of forever together I want to you guys to be the only group of people who will go through me through the end I want us to take care of each other even it's online a lot of feel deeply through words alone what more if we grow up together what more if we actually spend time in real life? And this is why I want us to grow with each other like a serious family would I love y'all so much I can't place myself anywhere without y'all genuinely thank you again for being apart of my forever Christmas together            
                          <p align="center">
                                      GIFTED BY REX
@@ -90,7 +88,7 @@ Thank you for being one of my biggest memories in 2026 and I'm hoping more of us
          <p align="center">
 <div align="center">
               <details>
-<summary>19th</summary>
+<summary>19th🎂</summary>
             <p align="center">
                         November 12 2026
                          <p align="center">
