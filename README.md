@@ -121,6 +121,7 @@ Thank you for being one of my biggest memories in 2026 and I'm hoping more of us
 <img width="200" alt="Screenshot_2026-11-12-16-35-57-609_com discord-edit" src="https://github.com/user-attachments/assets/471f7cce-1b95-4f20-ba0f-5dd0e23e2735" />
 <img width="200" alt="pony-town-hbd_2_chii__semiverb-boop-sit-blinking-padded-4x" src="https://github.com/user-attachments/assets/770cba08-c0b6-4ed2-8f11-72549fdf7e4d" />
                   <img width="400"alt="1000008203" src="https://github.com/user-attachments/assets/36f0418b-4425-4c41-a8ae-8e4cbd7c5cfd" />
+          <img width="500" alt="1000008801" src="https://github.com/user-attachments/assets/7f80ebb9-4f3d-4fa4-82ca-73f3ebe226e9" />
       </details>
                       <p align="center">
            <div align="center">
